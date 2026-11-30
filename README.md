@@ -23,6 +23,10 @@ A design for turning natural-language notes into actions a user can review. The 
 
 This project is documented as a design prototype. The design covers the intent schema, confirmation states, and tracking rules.
 
+## Neptune Edit Studio
+
+A local video editor with a revision-checked timeline, caption timing, and background rendering. [Engineering case study](neptune-edit-studio.md) · [Editor preview and synthetic sample](https://github.com/Rohitjangir14/neptune-edit-studio#editor-preview).
+
 ## More work
 
 - [GST batch reconciliation](gst-batch-reconciliation.md) explains period coverage, mixed-format parsing, and source lineage.
