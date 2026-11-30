@@ -1,6 +1,6 @@
 # Project case studies
 
-Two projects on making AI-assisted workflows reviewable. The first is a working Python workflow. The second is a system design.
+Project write-ups on reviewable AI workflows, media editing, data quality, and retail automation.
 
 ## Job Search Research Assistant
 
@@ -22,3 +22,10 @@ A design for turning natural-language notes into actions a user can review. The 
 - The execution layer accepts confirmed actions. Progress uses recorded outcomes so users can trace what was completed.
 
 This project is documented as a design prototype. The design covers the intent schema, confirmation states, and tracking rules.
+
+## More work
+
+- [GST batch reconciliation](gst-batch-reconciliation.md) explains period coverage, mixed-format parsing, and source lineage.
+- [Retail catalog assistant](retail-catalog-assistant.md) describes Gemini and Supabase integration for a Next.js storefront.
+- [Thinking Assistant design specification](https://github.com/Rohitjangir14/thinking-assistant-design) contains the full product and confirmation design.
+- [Storyboard and video pipeline](https://github.com/Rohitjangir14/storyboard-video-pipeline) includes a locally verified scene simulation.
