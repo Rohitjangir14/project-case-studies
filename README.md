@@ -32,4 +32,3 @@ A local video editor with a revision-checked timeline, caption timing, and backg
 - [GST batch reconciliation](gst-batch-reconciliation.md) explains period coverage, mixed-format parsing, and source lineage.
 - [Retail catalog assistant](retail-catalog-assistant.md) describes Gemini and Supabase integration for a Next.js storefront.
 - [Thinking Assistant design specification](https://github.com/Rohitjangir14/thinking-assistant-design) contains the full product and confirmation design.
-- [Storyboard and video pipeline](https://github.com/Rohitjangir14/storyboard-video-pipeline#reproduce-the-offline-demo) includes a 26-second captioned video and the command to reproduce it offline.
