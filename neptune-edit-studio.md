@@ -13,4 +13,4 @@ Neptune Edit Studio is a local-first video editing application for short-form vi
 
 Preview needs to stay responsive while export needs to finish predictably. Keeping time mapping common to both paths lets each use its own presentation implementation while preserving the source range each clip refers to. Video and speech processing run as background jobs so the editor can track their progress and handle cancellation.
 
-This page is a portfolio case study. It contains project architecture and technical decisions. Source files, working media, and project data remain private.
+The [public Neptune source snapshot](https://github.com/Rohitjangir14/neptune-edit-studio) includes the editor and its core packages. The release starts with an empty workspace. Working media, project records, and model weights are excluded.
