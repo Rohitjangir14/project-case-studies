@@ -11,7 +11,7 @@ An application workflow for finding relevant openings and preparing materials fo
 - A Playwright form checkpoint collects unanswered fields and leaves the application ready for a person to check before submission.
 - Outreach drafts can reference evidence from the posting and the candidate's verified project experience.
 
-The case study summarizes the architecture. The working repository and personal application records remain private.
+The [public source release](https://github.com/Rohitjangir14/job-search-research-assistant) includes synthetic inputs. Personal application records remain private.
 
 ## Thinking Assistant
 
